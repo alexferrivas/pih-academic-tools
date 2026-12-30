@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<oor:component-data xmlns:oor="http://openoffice.org/2001/registry" xmlns:xs="http://www.w3.org/2001/XMLSchema" oor:name="Addons" oor:package="org.openoffice.Office">
+ <node oor:name="AddonUI">
+  <node oor:name="OfficeMenuBar">
+   <node oor:name="org.pihacademic.writer.menu" oor:op="replace">
+    <prop oor:name="Title" oor:type="xs:string"><value xml:lang="es">PIH Academic</value><value xml:lang="en">PIH Academic</value></prop>
+    <prop oor:name="Context" oor:type="xs:string"><value>com.sun.star.text.TextDocument</value></prop>
+    <node oor:name="Submenu">
+     <node oor:name="m1" oor:op="replace"><prop oor:name="URL"><value>vnd.sun.star.script:PIH_Academic_LibreOffice.oxt|python|pih.py$cargar?language=Python&amp;location=user:uno_packages</value></prop><prop oor:name="Title"><value xml:lang="es">Cargar biblioteca (portapapeles o archivo)…</value><value xml:lang="en">Load library (clipboard or file)…</value></prop><prop oor:name="Target"><value>_self</value></prop></node>
+     <node oor:name="m2" oor:op="replace"><prop oor:name="URL"><value>vnd.sun.star.script:PIH_Academic_LibreOffice.oxt|python|pih.py$insertar_cita_dialogo?language=Python&amp;location=user:uno_packages</value></prop><prop oor:name="Title"><value xml:lang="es">Insertar cita…</value><value xml:lang="en">Insert citation…</value></prop><prop oor:name="Target"><value>_self</value></prop></node>
+     <node oor:name="m3" oor:op="replace"><prop oor:name="URL"><value>vnd.sun.star.script:PIH_Academic_LibreOffice.oxt|python|pih.py$apoyo_dialogo?language=Python&amp;location=user:uno_packages</value></prop><prop oor:name="Title"><value xml:lang="es">Apoyo bibliográfico para la frase seleccionada…</value><value xml:lang="en">Supporting references for the selected sentence…</value></prop><prop oor:name="Target"><value>_self</value></prop></node>
+     <node oor:name="m4" oor:op="replace"><prop oor:name="URL"><value>vnd.sun.star.script:PIH_Academic_LibreOffice.oxt|python|pih.py$bibliografia?language=Python&amp;location=user:uno_packages</value></prop><prop oor:name="Title"><value xml:lang="es">Insertar bibliografía</value><value xml:lang="en">Insert bibliography</value></prop><prop oor:name="Target"><value>_self</value></prop></node>
+    </node>
+   </node>
+  </node>
+ </node>
+</oor:component-data>

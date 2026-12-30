@@ -1,0 +1,15 @@
+{
+  "manifest_version": 2,
+  "name": "PIH Academic",
+  "version": "1.0.0",
+  "description": "Abre en PIH Academic los artículos seleccionados en Zotero. / Open the selected Zotero items in PIH Academic.",
+  "homepage_url": "https://pihacademic.org/",
+  "applications": {
+    "zotero": {
+      "id": "zotero@pihacademic.org",
+      "update_url": "https://pihacademic.org/descargas/zotero-updates.json",
+      "strict_min_version": "6.999",
+      "strict_max_version": "9.*"
+    }
+  }
+}

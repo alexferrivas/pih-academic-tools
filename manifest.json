@@ -1,0 +1,10 @@
+{
+  "id": "pih-academic-sync",
+  "name": "PIH Academic",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Keeps one note per publication in sync with your PIH Academic library (reading notes, quotes, codes, status). Free, no server.",
+  "author": "PIH Academic",
+  "authorUrl": "https://pihacademic.org",
+  "isDesktopOnly": false
+}
