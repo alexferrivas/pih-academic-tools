@@ -28,6 +28,8 @@ s=s.replace('/*__I18N__*/{}',json.dumps(dentro,ensure_ascii=False,separators=(',
 dm=os.path.join(D,'demos','demos.json')
 if os.path.exists(dm): s=s.replace('/*__DEMOS__*/{}',open(dm,encoding='utf-8').read().replace('</','<\\/'))
 assert '{{' not in s
+# Enlace fijo al manifest para que las tiendas (PWABuilder) lo vean sin esperar al JavaScript
+s=s.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<link rel="manifest" href="/app/manifest.webmanifest">',1)
 open(os.path.join(out,'index.html'),'w',encoding='utf-8').write(s)
 print('index.html',len(s),'bytes;',len(otros),'idiomas aparte')
 # Archivos de la app instalable (manifest, service worker, iconos): sin ellos «Instalar» da 404
