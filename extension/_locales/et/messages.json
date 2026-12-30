@@ -1,0 +1,14 @@
+{
+ "nombre": {
+  "message": "PIH Academic"
+ },
+ "descripcion": {
+  "message": "Salvesta PIH-i mis tahes veebilehelt"
+ },
+ "boton": {
+  "message": "Salvesta PIH-i"
+ },
+ "sinDoi": {
+  "message": "PIH Academic: sellelt lehelt ei leia ma ühtegi DOI-d. Proovi artikli lehte ajakirja veebisaidil."
+ }
+}

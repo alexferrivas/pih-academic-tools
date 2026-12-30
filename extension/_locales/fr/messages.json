@@ -1,0 +1,14 @@
+{
+ "nombre": {
+  "message": "PIH Academic"
+ },
+ "descripcion": {
+  "message": "Enregistrer dans PIH depuis n'importe quel site"
+ },
+ "boton": {
+  "message": "Enregistrer dans PIH"
+ },
+ "sinDoi": {
+  "message": "PIH Academic : aucun DOI trouvé sur cette page. Essayez la page de l'article sur le site de la revue."
+ }
+}

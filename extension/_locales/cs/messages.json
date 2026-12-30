@@ -1,0 +1,14 @@
+{
+ "nombre": {
+  "message": "PIH Academic"
+ },
+ "descripcion": {
+  "message": "Uložit do PIH z libovolného webu"
+ },
+ "boton": {
+  "message": "Uložit do PIH"
+ },
+ "sinDoi": {
+  "message": "PIH Academic: na této stránce nenacházím žádné DOI. Zkuste stránku článku na webu časopisu."
+ }
+}

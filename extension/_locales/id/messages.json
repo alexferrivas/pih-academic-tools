@@ -1,0 +1,14 @@
+{
+ "nombre": {
+  "message": "PIH Academic"
+ },
+ "descripcion": {
+  "message": "Simpan ke PIH dari situs mana pun"
+ },
+ "boton": {
+  "message": "Simpan ke PIH"
+ },
+ "sinDoi": {
+  "message": "PIH Academic: tidak ada DOI di halaman ini. Coba di halaman artikel pada situs jurnal."
+ }
+}

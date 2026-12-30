@@ -1,0 +1,64 @@
+{
+ "nombre": {
+  "message": "PIH Academic"
+ },
+ "descripcion": {
+  "message": "Save to PIH from any website"
+ },
+ "boton": {
+  "message": "Save to PIH"
+ },
+ "sinDoi": {
+  "message": "PIH Academic: I cannot find any DOI on this page. Try the article's page on the journal's website."
+ },
+ "popupOpciones": {
+  "message": "Options"
+ },
+ "popupBuscando": {
+  "message": "Looking for DOIs on this page…"
+ },
+ "popupNinguno": {
+  "message": "Tick at least one article."
+ },
+ "popupEstado": {
+  "message": "Save as"
+ },
+ "popupCap": {
+  "message": "Chapter (optional)"
+ },
+ "popupGuardar": {
+  "message": "Save ticked"
+ },
+ "popupMarcarTodos": {
+  "message": "Tick/untick all"
+ },
+ "popupYa": {
+  "message": "already in PIH"
+ },
+ "popupBiblioteca": {
+  "message": "Find in my library"
+ },
+ "popupNotaRapido": {
+  "message": "Quick mode: PIH will open in a new tab. Put your personal PIH address in Options to save without opening it and see what you already have (✓)."
+ },
+ "avisoDireccion": {
+  "message": "I cannot open your personal PIH with the address in Options. Check it is the “Deploy” one (ends in /exec), that you are signed in to Google in this browser and that your PIH has the new version."
+ },
+ "estParaLeer": {
+  "message": "To read"
+ },
+ "estLeido": {
+  "message": "Read"
+ },
+ "estPendiente": {
+  "message": "Pending"
+ },
+ "insigniaYa": {
+  "message": "PIH Academic: already in your PIH ($EST$)",
+  "placeholders": {
+   "est": {
+    "content": "$1"
+   }
+  }
+ }
+}

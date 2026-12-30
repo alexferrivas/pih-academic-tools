@@ -1,0 +1,14 @@
+{
+ "nombre": {
+  "message": "PIH Academic"
+ },
+ "descripcion": {
+  "message": "Zapisz w PIH z dowolnej strony"
+ },
+ "boton": {
+  "message": "Zapisz w PIH"
+ },
+ "sinDoi": {
+  "message": "PIH Academic: nie znajduję żadnego DOI na tej stronie. Spróbuj na stronie artykułu w witrynie czasopisma."
+ }
+}

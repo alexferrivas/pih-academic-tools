@@ -1,0 +1,14 @@
+{
+ "nombre": {
+  "message": "PIH Academic"
+ },
+ "descripcion": {
+  "message": "ذخیره در PIH از هر وب‌سایتی"
+ },
+ "boton": {
+  "message": "ذخیره در PIH"
+ },
+ "sinDoi": {
+  "message": "PIH Academic: هیچ DOI در این صفحه پیدا نکردم. صفحهٔ مقاله در وب‌سایت مجله را امتحان کنید."
+ }
+}

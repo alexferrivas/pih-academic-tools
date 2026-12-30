@@ -1,0 +1,14 @@
+{
+ "nombre": {
+  "message": "PIH Academic"
+ },
+ "descripcion": {
+  "message": "Gem i PIH fra et hvilket som helst websted"
+ },
+ "boton": {
+  "message": "Gem i PIH"
+ },
+ "sinDoi": {
+  "message": "PIH Academic: jeg kan ikke finde nogen DOI på denne side. Prøv artiklens side på tidsskriftets websted."
+ }
+}

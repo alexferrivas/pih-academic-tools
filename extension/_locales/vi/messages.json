@@ -1,0 +1,14 @@
+{
+ "nombre": {
+  "message": "PIH Academic"
+ },
+ "descripcion": {
+  "message": "Lưu vào PIH từ bất kỳ trang web nào"
+ },
+ "boton": {
+  "message": "Lưu vào PIH"
+ },
+ "sinDoi": {
+  "message": "PIH Academic: không tìm thấy DOI nào trên trang này. Hãy thử trang của bài báo trên website của tạp chí."
+ }
+}

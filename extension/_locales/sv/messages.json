@@ -1,0 +1,14 @@
+{
+ "nombre": {
+  "message": "PIH Academic"
+ },
+ "descripcion": {
+  "message": "Spara i PIH från vilken webbplats som helst"
+ },
+ "boton": {
+  "message": "Spara i PIH"
+ },
+ "sinDoi": {
+  "message": "PIH Academic: jag hittar ingen DOI på den här sidan. Prova artikelns sida på tidskriftens webbplats."
+ }
+}

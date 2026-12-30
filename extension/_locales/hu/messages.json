@@ -1,0 +1,14 @@
+{
+ "nombre": {
+  "message": "PIH Academic"
+ },
+ "descripcion": {
+  "message": "Mentés a PIH-be bármely weboldalról"
+ },
+ "boton": {
+  "message": "Mentés a PIH-be"
+ },
+ "sinDoi": {
+  "message": "PIH Academic: ezen az oldalon nem találok DOI-t. Próbáld a cikk oldalán a folyóirat webhelyén."
+ }
+}

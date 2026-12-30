@@ -1,0 +1,14 @@
+{
+ "nombre": {
+  "message": "PIH Academic"
+ },
+ "descripcion": {
+  "message": "যেকোনো ওয়েবসাইট থেকে PIH-এ সংরক্ষণ করুন"
+ },
+ "boton": {
+  "message": "PIH-এ সংরক্ষণ"
+ },
+ "sinDoi": {
+  "message": "PIH Academic: এই পাতায় কোনো DOI পাওয়া যায়নি। জার্নালের ওয়েবসাইটে প্রবন্ধের পাতায় চেষ্টা করুন।"
+ }
+}

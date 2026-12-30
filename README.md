@@ -2,6 +2,9 @@
 
 Herramientas para [PIH Academic](https://pihacademic.org). Licencia AGPL-3.0. / Companion tools for PIH Academic.
 
+## Código de la app / App source
+`app/` (la aplicación web y sus idiomas), `pwa/` y `extension/` (extensión de navegador). Se construye con / Build with `python3 app/build_split.py salida/`.
+
 ## Obsidian
 Una nota por publicación, sincronizada con tu copia de PIH. / One note per publication, synced with your PIH backup (`manifest.json`, `main.js`).
 

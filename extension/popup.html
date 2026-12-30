@@ -1,0 +1,28 @@
+<!doctype html><html><meta charset="utf-8"><title>PIH Academic</title>
+<style>
+body{font:14px/1.45 system-ui,sans-serif;margin:0;width:380px;color:#1b1f24;background:#fff}
+header{padding:12px 14px;background:#0f766e;color:#fff;display:flex;justify-content:space-between;align-items:center}
+header b{font-size:15px} header a{color:#fff;font-size:13px}
+main{padding:12px 14px}
+.doi{display:flex;gap:8px;align-items:flex-start;padding:6px 0;border-bottom:1px solid #e5e7eb}
+.doi small{display:block;color:#555;word-break:break-all}
+.doi .t{font-weight:600}
+.ya{color:#0f766e;font-weight:700}
+label{display:block;margin-top:10px;font-weight:600}
+select,input[type=text]{width:100%;padding:7px;box-sizing:border-box;font:inherit}
+button{padding:8px 12px;font:inherit;cursor:pointer;border-radius:8px;border:1px solid #0f766e;background:#fff;color:#0f766e}
+button.prim{background:#0f766e;color:#fff;border-color:#0f766e}
+.fila{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;align-items:center}
+.aviso{background:#fef3c7;color:#78350f;padding:8px 10px;border-radius:8px;margin:8px 0}
+.ok{background:#d1fae5;color:#065f46;padding:8px 10px;border-radius:8px;margin:8px 0}
+#lista{max-height:230px;overflow:auto}
+.nota{color:#555;font-size:12px;margin-top:8px}
+</style>
+<body><header><b id="tit">PIH Academic</b><a href="#" id="opc"></a></header>
+<main><div id="overleaf" hidden></div><div id="estado"></div><div id="lista"></div>
+<div id="form" hidden>
+<label for="est" id="l-est"></label><select id="est"><option value="Para leer"></option><option value="Leído"></option><option value="Pendiente"></option></select>
+<label for="cap" id="l-cap"></label><input type="text" id="cap" maxlength="80">
+<div class="fila"><button class="prim" id="gu"></button><button id="todos"></button><button id="bib"></button></div>
+</div><div id="msg" role="status"></div><div class="nota" id="nota"></div></main>
+<script src="pih.js"></script><script src="overleaf.js"></script><script src="popup.js"></script></body></html>

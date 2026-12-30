@@ -1,0 +1,14 @@
+{
+ "nombre": {
+  "message": "PIH Academic"
+ },
+ "descripcion": {
+  "message": "Lagre i PIH fra et hvilket som helst nettsted"
+ },
+ "boton": {
+  "message": "Lagre i PIH"
+ },
+ "sinDoi": {
+  "message": "PIH Academic: jeg finner ingen DOI på denne siden. Prøv artikkelens side på tidsskriftets nettsted."
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "nombre": {
+  "message": "PIH Academic"
+ },
+ "descripcion": {
+  "message": "Сачувај у PIH са било ког сајта"
+ },
+ "boton": {
+  "message": "Сачувај у PIH"
+ },
+ "sinDoi": {
+  "message": "PIH Academic: на овој страници не налазим ниједан DOI. Покушај на страници чланка на сајту часописа."
+ }
+}

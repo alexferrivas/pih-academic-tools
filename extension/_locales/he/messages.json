@@ -1,0 +1,14 @@
+{
+ "nombre": {
+  "message": "PIH Academic"
+ },
+ "descripcion": {
+  "message": "שמירה ב-PIH מכל אתר"
+ },
+ "boton": {
+  "message": "שמירה ב-PIH"
+ },
+ "sinDoi": {
+  "message": "PIH Academic: לא נמצא DOI בדף הזה. נסו את דף המאמר באתר כתב העת."
+ }
+}

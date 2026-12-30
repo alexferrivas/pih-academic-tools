@@ -1,0 +1,14 @@
+{
+ "nombre": {
+  "message": "PIH Academic"
+ },
+ "descripcion": {
+  "message": "Opslaan in PIH vanaf elke website"
+ },
+ "boton": {
+  "message": "Opslaan in PIH"
+ },
+ "sinDoi": {
+  "message": "PIH Academic: ik vind geen DOI op deze pagina. Probeer de pagina van het artikel op de website van het tijdschrift."
+ }
+}

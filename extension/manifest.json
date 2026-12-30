@@ -1,0 +1,57 @@
+{
+ "manifest_version": 3,
+ "name": "__MSG_nombre__",
+ "description": "__MSG_descripcion__",
+ "version": "1.6.0",
+ "default_locale": "es",
+ "homepage_url": "https://pihacademic.org/",
+ "icons": {
+  "16": "iconos/i16.png",
+  "32": "iconos/i32.png",
+  "48": "iconos/i48.png",
+  "128": "iconos/i128.png"
+ },
+ "action": {
+  "default_title": "__MSG_boton__",
+  "default_icon": {
+   "16": "iconos/i16.png",
+   "32": "iconos/i32.png"
+  },
+  "default_popup": "popup.html"
+ },
+ "permissions": [
+  "activeTab",
+  "scripting",
+  "contextMenus",
+  "storage"
+ ],
+ "background": {
+  "service_worker": "fondo.js",
+  "scripts": [
+   "pih.js",
+   "fondo.js"
+  ]
+ },
+ "browser_specific_settings": {
+  "gecko": {
+   "id": "guardar@pihacademic.org",
+   "strict_min_version": "128.0",
+   "data_collection_permissions": {
+    "required": [
+     "none"
+    ]
+   }
+  }
+ },
+ "options_ui": {
+  "page": "opciones.html",
+  "open_in_tab": true
+ },
+ "host_permissions": [
+  "https://script.google.com/*",
+  "https://script.googleusercontent.com/*"
+ ],
+ "optional_host_permissions": [
+  "<all_urls>"
+ ]
+}

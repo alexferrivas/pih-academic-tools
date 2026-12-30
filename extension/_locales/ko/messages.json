@@ -1,0 +1,14 @@
+{
+ "nombre": {
+  "message": "PIH Academic"
+ },
+ "descripcion": {
+  "message": "어느 웹사이트에서나 PIH에 저장"
+ },
+ "boton": {
+  "message": "PIH에 저장"
+ },
+ "sinDoi": {
+  "message": "PIH Academic: 이 페이지에서 DOI를 찾을 수 없습니다. 학술지 사이트의 논문 페이지에서 다시 시도하세요."
+ }
+}

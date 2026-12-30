@@ -1,0 +1,14 @@
+{
+ "nombre": {
+  "message": "PIH Academic"
+ },
+ "descripcion": {
+  "message": "Salva in PIH da qualsiasi sito"
+ },
+ "boton": {
+  "message": "Salva in PIH"
+ },
+ "sinDoi": {
+  "message": "PIH Academic: non trovo nessun DOI in questa pagina. Prova sulla pagina dell'articolo sul sito della rivista."
+ }
+}

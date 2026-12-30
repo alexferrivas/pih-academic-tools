@@ -1,0 +1,14 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><title>PIH Academic · Opciones</title>
+<body style="font:16px system-ui;max-width:680px;margin:40px auto;padding:0 16px;line-height:1.5">
+<h1>PIH Academic · Guardar en PIH</h1>
+<h2 style="font-size:19px">1. ¿Dónde quieres guardar los artículos?</h2>
+<p>Si usas tu PIH personal (modo automático), pega aquí la dirección de tu web, la que empieza por <code>https://script.google.com/macros/s/…/exec</code>. Con ella la extensión guarda sin abrir PIH, avisa de lo que ya tienes (✓) y respeta el estado y el capítulo que elijas. Si lo dejas vacío, se usa el modo rápido de <b>pihacademic.org/app</b>, que se abre en una pestaña nueva (allí no se puede saber qué tienes ya guardado, pero PIH no duplica).</p>
+<p><label>Dirección de tu PIH personal<br><input id="d" style="width:100%;padding:8px" placeholder="https://script.google.com/macros/s/…/exec"></label></p>
+<h2 style="font-size:19px">2. Tu biblioteca universitaria (opcional)</h2>
+<p>Para el botón «Buscar en mi biblioteca». Pega la dirección que te da tu biblioteca: un proxy (acaba en <code>url=</code>, por ejemplo <code>https://ezproxy.tuuniversidad.es/login?url=</code>) o el resolvedor OpenURL (Alma, SFX, 360 Link…). Es la misma que pones en «Mi biblioteca» dentro de PIH.</p>
+<p><label>Dirección de tu biblioteca<br><input id="b" style="width:100%;padding:8px" placeholder="https://…"></label></p>
+<h2 style="font-size:19px">3. Ver «✓ ya en PIH» sin hacer clic (opcional)</h2>
+<p>Si lo activas, cuando abras la página de un artículo que ya tienes en tu PIH personal, el botón de la extensión muestra un <b>✓</b> verde, sin pulsar nada. Para eso el navegador te pedirá permiso para que la extensión lea las páginas que abres: solo busca el DOI del artículo y se lo pregunta a tu propio PIH. No guarda tu historial ni envía nada a nadie más. Necesita tu PIH personal (punto 1).</p>
+<p><label style="font-weight:600"><input type="checkbox" id="a"> Mostrar ✓ en el botón cuando el artículo ya esté en mi PIH</label></p>
+<p><button id="g" style="padding:8px 16px">Guardar y comprobar</button> <span id="m" role="status"></span></p>
+<script src="pih.js"></script><script src="opciones.js"></script></body></html>

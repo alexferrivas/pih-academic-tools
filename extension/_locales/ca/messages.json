@@ -1,0 +1,14 @@
+{
+ "nombre": {
+  "message": "PIH Academic"
+ },
+ "descripcion": {
+  "message": "Desa a PIH des de qualsevol web"
+ },
+ "boton": {
+  "message": "Desa a PIH"
+ },
+ "sinDoi": {
+  "message": "PIH Academic: no trobo cap DOI en aquesta pàgina. Prova-ho a la pàgina de l'article a la revista."
+ }
+}

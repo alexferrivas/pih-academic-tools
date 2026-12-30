@@ -1,0 +1,14 @@
+{
+ "nombre": {
+  "message": "PIH Academic"
+ },
+ "descripcion": {
+  "message": "किसी भी वेबसाइट से PIH में सहेजें"
+ },
+ "boton": {
+  "message": "PIH में सहेजें"
+ },
+ "sinDoi": {
+  "message": "PIH Academic: इस पेज पर कोई DOI नहीं मिला। पत्रिका की वेबसाइट पर लेख के पेज पर आज़माएँ।"
+ }
+}

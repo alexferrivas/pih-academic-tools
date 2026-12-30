@@ -1,0 +1,14 @@
+{
+ "nombre": {
+  "message": "PIH Academic"
+ },
+ "descripcion": {
+  "message": "บันทึกลง PIH จากเว็บไซต์ใดก็ได้"
+ },
+ "boton": {
+  "message": "บันทึกลง PIH"
+ },
+ "sinDoi": {
+  "message": "PIH Academic: ไม่พบ DOI ในหน้านี้ ลองใช้หน้าบทความบนเว็บไซต์ของวารสาร"
+ }
+}

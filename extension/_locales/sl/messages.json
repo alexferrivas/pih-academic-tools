@@ -1,0 +1,14 @@
+{
+ "nombre": {
+  "message": "PIH Academic"
+ },
+ "descripcion": {
+  "message": "Shrani v PIH s katere koli spletne strani"
+ },
+ "boton": {
+  "message": "Shrani v PIH"
+ },
+ "sinDoi": {
+  "message": "PIH Academic: na tej strani ne najdem nobenega DOI. Poskusi na strani članka na spletišču revije."
+ }
+}

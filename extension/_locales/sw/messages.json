@@ -1,0 +1,14 @@
+{
+ "nombre": {
+  "message": "PIH Academic"
+ },
+ "descripcion": {
+  "message": "Hifadhi kwenye PIH kutoka tovuti yoyote"
+ },
+ "boton": {
+  "message": "Hifadhi kwenye PIH"
+ },
+ "sinDoi": {
+  "message": "PIH Academic: sipati DOI yoyote kwenye ukurasa huu. Jaribu ukurasa wa makala kwenye tovuti ya jarida."
+ }
+}

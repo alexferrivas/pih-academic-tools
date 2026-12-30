@@ -1,0 +1,14 @@
+{
+ "nombre": {
+  "message": "PIH Academic"
+ },
+ "descripcion": {
+  "message": "Tallenna PIH:iin miltä tahansa sivustolta"
+ },
+ "boton": {
+  "message": "Tallenna PIH:iin"
+ },
+ "sinDoi": {
+  "message": "PIH Academic: tältä sivulta ei löydy DOI-tunnusta. Kokeile artikkelin sivua lehden verkkosivustolla."
+ }
+}

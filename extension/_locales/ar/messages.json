@@ -1,0 +1,14 @@
+{
+ "nombre": {
+  "message": "PIH Academic"
+ },
+ "descripcion": {
+  "message": "الحفظ في PIH من أي موقع"
+ },
+ "boton": {
+  "message": "احفظ في PIH"
+ },
+ "sinDoi": {
+  "message": "PIH Academic: لم أجد أي DOI في هذه الصفحة. جرّب صفحة المقال في موقع المجلة."
+ }
+}

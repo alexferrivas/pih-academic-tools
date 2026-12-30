@@ -1,0 +1,14 @@
+{
+ "nombre": {
+  "message": "PIH Academic"
+ },
+ "descripcion": {
+  "message": "どのサイトからでも PIH に保存"
+ },
+ "boton": {
+  "message": "PIH に保存"
+ },
+ "sinDoi": {
+  "message": "PIH Academic：このページに DOI が見つかりません。学術誌のサイトにある論文のページで試してください。"
+ }
+}

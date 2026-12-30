@@ -1,0 +1,14 @@
+{
+ "nombre": {
+  "message": "PIH Academic"
+ },
+ "descripcion": {
+  "message": "Herhangi bir siteden PIH'e kaydedin"
+ },
+ "boton": {
+  "message": "PIH'e kaydet"
+ },
+ "sinDoi": {
+  "message": "PIH Academic: bu sayfada hiç DOI bulamıyorum. Derginin sitesindeki makale sayfasını deneyin."
+ }
+}

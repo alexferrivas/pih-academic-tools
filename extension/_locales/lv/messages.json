@@ -1,0 +1,14 @@
+{
+ "nombre": {
+  "message": "PIH Academic"
+ },
+ "descripcion": {
+  "message": "Saglabāt PIH no jebkuras vietnes"
+ },
+ "boton": {
+  "message": "Saglabāt PIH"
+ },
+ "sinDoi": {
+  "message": "PIH Academic: šajā lapā neatradu nevienu DOI. Mēģiniet raksta lapā žurnāla vietnē."
+ }
+}

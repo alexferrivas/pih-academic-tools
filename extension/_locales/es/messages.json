@@ -1,0 +1,64 @@
+{
+ "nombre": {
+  "message": "PIH Academic"
+ },
+ "descripcion": {
+  "message": "Guardar en PIH desde cualquier web"
+ },
+ "boton": {
+  "message": "Guardar en PIH"
+ },
+ "sinDoi": {
+  "message": "PIH Academic: no encuentro ningún DOI en esta página. Prueba en la página del artículo en la revista."
+ },
+ "popupOpciones": {
+  "message": "Opciones"
+ },
+ "popupBuscando": {
+  "message": "Buscando DOI en esta página…"
+ },
+ "popupNinguno": {
+  "message": "Marca al menos un artículo."
+ },
+ "popupEstado": {
+  "message": "Guardar como"
+ },
+ "popupCap": {
+  "message": "Capítulo (opcional)"
+ },
+ "popupGuardar": {
+  "message": "Guardar los marcados"
+ },
+ "popupMarcarTodos": {
+  "message": "Marcar/desmarcar todos"
+ },
+ "popupYa": {
+  "message": "ya está en PIH"
+ },
+ "popupBiblioteca": {
+  "message": "Buscar en mi biblioteca"
+ },
+ "popupNotaRapido": {
+  "message": "Modo rápido: se abrirá PIH en una pestaña nueva. Pon la dirección de tu PIH personal en Opciones para guardar sin abrirlo y ver qué tienes ya (✓)."
+ },
+ "avisoDireccion": {
+  "message": "No consigo abrir tu PIH personal con la dirección de Opciones. Revisa que sea la de «Implementar» (acaba en /exec), que hayas iniciado sesión en Google en este navegador y que tu PIH tenga la versión nueva."
+ },
+ "estParaLeer": {
+  "message": "Para leer"
+ },
+ "estLeido": {
+  "message": "Leído"
+ },
+ "estPendiente": {
+  "message": "Pendiente"
+ },
+ "insigniaYa": {
+  "message": "PIH Academic: ya está en tu PIH ($EST$)",
+  "placeholders": {
+   "est": {
+    "content": "$1"
+   }
+  }
+ }
+}
