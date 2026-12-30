@@ -10,5 +10,38 @@
  },
  "sinDoi": {
   "message": "PIH Academic: tidak ada DOI di halaman ini. Coba di halaman artikel pada situs jurnal."
+ },
+ "ol_tit": {
+  "message": "Sitasi di Overleaf"
+ },
+ "ol_carga": {
+  "message": "Muat pustaka Anda: di PIH, Ekspor › CSL-JSON."
+ },
+ "ol_otra": {
+  "message": "Ganti pustaka"
+ },
+ "ol_busca": {
+  "message": "Cari menurut penulis, judul, atau tahun"
+ },
+ "ol_cita": {
+  "message": "Sitasi"
+ },
+ "ol_bib": {
+  "message": "Salin untuk .bib"
+ },
+ "ol_ok": {
+  "message": "Sitasi disisipkan."
+ },
+ "ol_copiado": {
+  "message": "Disalin. Tempel di berkas .bib Anda."
+ },
+ "ol_noed": {
+  "message": "Klik dulu di dalam teks editor."
+ },
+ "ol_mal": {
+  "message": "Berkas bukan CSL-JSON yang valid."
+ },
+ "ol_n": {
+  "message": "referensi"
  }
 }

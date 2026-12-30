@@ -10,5 +10,38 @@
  },
  "sinDoi": {
   "message": "PIH Academic: nu găsesc niciun DOI pe această pagină. Încearcă pagina articolului de pe site-ul revistei."
+ },
+ "ol_tit": {
+  "message": "Citează în Overleaf"
+ },
+ "ol_carga": {
+  "message": "Încarcă biblioteca: în PIH, Exportă › CSL-JSON."
+ },
+ "ol_otra": {
+  "message": "Schimbă biblioteca"
+ },
+ "ol_busca": {
+  "message": "Caută după autor, titlu sau an"
+ },
+ "ol_cita": {
+  "message": "Citează"
+ },
+ "ol_bib": {
+  "message": "Copiază pentru .bib"
+ },
+ "ol_ok": {
+  "message": "Citare inserată."
+ },
+ "ol_copiado": {
+  "message": "Copiat. Lipește în fișierul .bib."
+ },
+ "ol_noed": {
+  "message": "Dă clic mai întâi în textul editorului."
+ },
+ "ol_mal": {
+  "message": "Fișierul nu este un CSL-JSON valid."
+ },
+ "ol_n": {
+  "message": "referințe"
  }
 }

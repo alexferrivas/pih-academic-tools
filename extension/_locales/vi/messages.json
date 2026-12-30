@@ -10,5 +10,38 @@
  },
  "sinDoi": {
   "message": "PIH Academic: không tìm thấy DOI nào trên trang này. Hãy thử trang của bài báo trên website của tạp chí."
+ },
+ "ol_tit": {
+  "message": "Trích dẫn trong Overleaf"
+ },
+ "ol_carga": {
+  "message": "Tải thư viện của bạn: trong PIH, Xuất › CSL-JSON."
+ },
+ "ol_otra": {
+  "message": "Đổi thư viện"
+ },
+ "ol_busca": {
+  "message": "Tìm theo tác giả, tiêu đề hoặc năm"
+ },
+ "ol_cita": {
+  "message": "Trích dẫn"
+ },
+ "ol_bib": {
+  "message": "Sao chép cho .bib"
+ },
+ "ol_ok": {
+  "message": "Đã chèn trích dẫn."
+ },
+ "ol_copiado": {
+  "message": "Đã sao chép. Dán vào tệp .bib."
+ },
+ "ol_noed": {
+  "message": "Trước tiên hãy bấm vào văn bản trong trình soạn thảo."
+ },
+ "ol_mal": {
+  "message": "Tệp không phải CSL-JSON hợp lệ."
+ },
+ "ol_n": {
+  "message": "tài liệu"
  }
 }

@@ -10,5 +10,38 @@
  },
  "sinDoi": {
   "message": "PIH Academic: לא נמצא DOI בדף הזה. נסו את דף המאמר באתר כתב העת."
+ },
+ "ol_tit": {
+  "message": "ציטוט ב-Overleaf"
+ },
+ "ol_carga": {
+  "message": "טענו את הספרייה: ב-PIH, ייצוא › CSL-JSON."
+ },
+ "ol_otra": {
+  "message": "החלפת ספרייה"
+ },
+ "ol_busca": {
+  "message": "חיפוש לפי מחבר, כותרת או שנה"
+ },
+ "ol_cita": {
+  "message": "ציטוט"
+ },
+ "ol_bib": {
+  "message": "העתקה לקובץ ‎.bib"
+ },
+ "ol_ok": {
+  "message": "הציטוט הוכנס."
+ },
+ "ol_copiado": {
+  "message": "הועתק. הדביקו בקובץ ‎.bib."
+ },
+ "ol_noed": {
+  "message": "לחצו קודם בתוך טקסט העורך."
+ },
+ "ol_mal": {
+  "message": "הקובץ אינו CSL-JSON תקין."
+ },
+ "ol_n": {
+  "message": "מקורות"
  }
 }

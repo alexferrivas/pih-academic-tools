@@ -10,5 +10,38 @@
  },
  "sinDoi": {
   "message": "PIH Academic: ไม่พบ DOI ในหน้านี้ ลองใช้หน้าบทความบนเว็บไซต์ของวารสาร"
+ },
+ "ol_tit": {
+  "message": "อ้างอิงใน Overleaf"
+ },
+ "ol_carga": {
+  "message": "โหลดคลังของคุณ: ใน PIH เลือก ส่งออก › CSL-JSON"
+ },
+ "ol_otra": {
+  "message": "เปลี่ยนคลัง"
+ },
+ "ol_busca": {
+  "message": "ค้นหาตามผู้แต่ง ชื่อเรื่อง หรือปี"
+ },
+ "ol_cita": {
+  "message": "อ้างอิง"
+ },
+ "ol_bib": {
+  "message": "คัดลอกสำหรับ .bib"
+ },
+ "ol_ok": {
+  "message": "แทรกการอ้างอิงแล้ว"
+ },
+ "ol_copiado": {
+  "message": "คัดลอกแล้ว วางในไฟล์ .bib ของคุณ"
+ },
+ "ol_noed": {
+  "message": "คลิกในข้อความของตัวแก้ไขก่อน"
+ },
+ "ol_mal": {
+  "message": "ไฟล์ไม่ใช่ CSL-JSON ที่ถูกต้อง"
+ },
+ "ol_n": {
+  "message": "รายการอ้างอิง"
  }
 }

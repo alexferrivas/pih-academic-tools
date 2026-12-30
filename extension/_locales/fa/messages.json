@@ -10,5 +10,38 @@
  },
  "sinDoi": {
   "message": "PIH Academic: هیچ DOI در این صفحه پیدا نکردم. صفحهٔ مقاله در وب‌سایت مجله را امتحان کنید."
+ },
+ "ol_tit": {
+  "message": "استناد در Overleaf"
+ },
+ "ol_carga": {
+  "message": "کتابخانه خود را بارگذاری کنید: در PIH، برون‌بری › CSL-JSON."
+ },
+ "ol_otra": {
+  "message": "تغییر کتابخانه"
+ },
+ "ol_busca": {
+  "message": "جستجو بر اساس نویسنده، عنوان یا سال"
+ },
+ "ol_cita": {
+  "message": "استناد"
+ },
+ "ol_bib": {
+  "message": "کپی برای ‎.bib"
+ },
+ "ol_ok": {
+  "message": "استناد درج شد."
+ },
+ "ol_copiado": {
+  "message": "کپی شد. در فایل ‎.bib بچسبانید."
+ },
+ "ol_noed": {
+  "message": "ابتدا داخل متن ویرایشگر کلیک کنید."
+ },
+ "ol_mal": {
+  "message": "این فایل CSL-JSON معتبر نیست."
+ },
+ "ol_n": {
+  "message": "مرجع"
  }
 }

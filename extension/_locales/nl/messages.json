@@ -10,5 +10,38 @@
  },
  "sinDoi": {
   "message": "PIH Academic: ik vind geen DOI op deze pagina. Probeer de pagina van het artikel op de website van het tijdschrift."
+ },
+ "ol_tit": {
+  "message": "Citeren in Overleaf"
+ },
+ "ol_carga": {
+  "message": "Laad je bibliotheek: in PIH, Exporteren › CSL-JSON."
+ },
+ "ol_otra": {
+  "message": "Andere bibliotheek"
+ },
+ "ol_busca": {
+  "message": "Zoek op auteur, titel of jaar"
+ },
+ "ol_cita": {
+  "message": "Citeren"
+ },
+ "ol_bib": {
+  "message": "Kopiëren voor .bib"
+ },
+ "ol_ok": {
+  "message": "Citaat ingevoegd."
+ },
+ "ol_copiado": {
+  "message": "Gekopieerd. Plak in je .bib-bestand."
+ },
+ "ol_noed": {
+  "message": "Klik eerst in de tekst van de editor."
+ },
+ "ol_mal": {
+  "message": "Het bestand is geen geldig CSL-JSON."
+ },
+ "ol_n": {
+  "message": "referenties"
  }
 }

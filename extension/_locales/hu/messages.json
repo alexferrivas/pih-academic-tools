@@ -10,5 +10,38 @@
  },
  "sinDoi": {
   "message": "PIH Academic: ezen az oldalon nem találok DOI-t. Próbáld a cikk oldalán a folyóirat webhelyén."
+ },
+ "ol_tit": {
+  "message": "Hivatkozás az Overleafben"
+ },
+ "ol_carga": {
+  "message": "Töltsd be a könyvtáradat: a PIH-ben Exportálás › CSL-JSON."
+ },
+ "ol_otra": {
+  "message": "Könyvtár cseréje"
+ },
+ "ol_busca": {
+  "message": "Keresés szerző, cím vagy év szerint"
+ },
+ "ol_cita": {
+  "message": "Hivatkozás"
+ },
+ "ol_bib": {
+  "message": "Másolás a .bib fájlba"
+ },
+ "ol_ok": {
+  "message": "Hivatkozás beszúrva."
+ },
+ "ol_copiado": {
+  "message": "Másolva. Illeszd be a .bib fájlba."
+ },
+ "ol_noed": {
+  "message": "Előbb kattints a szerkesztő szövegébe."
+ },
+ "ol_mal": {
+  "message": "A fájl nem érvényes CSL-JSON."
+ },
+ "ol_n": {
+  "message": "hivatkozás"
  }
 }

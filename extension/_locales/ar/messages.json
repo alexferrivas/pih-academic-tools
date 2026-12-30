@@ -10,5 +10,38 @@
  },
  "sinDoi": {
   "message": "PIH Academic: لم أجد أي DOI في هذه الصفحة. جرّب صفحة المقال في موقع المجلة."
+ },
+ "ol_tit": {
+  "message": "الاستشهاد في Overleaf"
+ },
+ "ol_carga": {
+  "message": "حمّل مكتبتك: في PIH، تصدير › CSL-JSON."
+ },
+ "ol_otra": {
+  "message": "تغيير المكتبة"
+ },
+ "ol_busca": {
+  "message": "ابحث بالمؤلف أو العنوان أو السنة"
+ },
+ "ol_cita": {
+  "message": "استشهاد"
+ },
+ "ol_bib": {
+  "message": "نسخ إلى ملف ‎.bib"
+ },
+ "ol_ok": {
+  "message": "تم إدراج الاستشهاد."
+ },
+ "ol_copiado": {
+  "message": "تم النسخ. الصقه في ملف ‎.bib."
+ },
+ "ol_noed": {
+  "message": "انقر أولًا داخل نص المحرر."
+ },
+ "ol_mal": {
+  "message": "الملف ليس CSL-JSON صالحًا."
+ },
+ "ol_n": {
+  "message": "مرجع"
  }
 }

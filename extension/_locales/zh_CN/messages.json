@@ -10,5 +10,38 @@
  },
  "sinDoi": {
   "message": "PIH Academic：在此页面上找不到任何 DOI。请在期刊网站上的文章页面重试。"
+ },
+ "ol_tit": {
+  "message": "在 Overleaf 中引用"
+ },
+ "ol_carga": {
+  "message": "载入文献库：在 PIH 中选择“导出 › CSL-JSON”。"
+ },
+ "ol_otra": {
+  "message": "更换文献库"
+ },
+ "ol_busca": {
+  "message": "按作者、标题或年份搜索"
+ },
+ "ol_cita": {
+  "message": "引用"
+ },
+ "ol_bib": {
+  "message": "复制到 .bib"
+ },
+ "ol_ok": {
+  "message": "已插入引用。"
+ },
+ "ol_copiado": {
+  "message": "已复制。请粘贴到你的 .bib 文件。"
+ },
+ "ol_noed": {
+  "message": "请先点击编辑器中的正文。"
+ },
+ "ol_mal": {
+  "message": "该文件不是有效的 CSL-JSON。"
+ },
+ "ol_n": {
+  "message": "条文献"
  }
 }

@@ -10,5 +10,38 @@
  },
  "sinDoi": {
   "message": "PIH Academic: sellelt lehelt ei leia ma ühtegi DOI-d. Proovi artikli lehte ajakirja veebisaidil."
+ },
+ "ol_tit": {
+  "message": "Viita Overleafis"
+ },
+ "ol_carga": {
+  "message": "Laadi oma kogu: PIH-is Ekspordi › CSL-JSON."
+ },
+ "ol_otra": {
+  "message": "Vaheta kogu"
+ },
+ "ol_busca": {
+  "message": "Otsi autori, pealkirja või aasta järgi"
+ },
+ "ol_cita": {
+  "message": "Viita"
+ },
+ "ol_bib": {
+  "message": "Kopeeri .bib-faili jaoks"
+ },
+ "ol_ok": {
+  "message": "Viide lisatud."
+ },
+ "ol_copiado": {
+  "message": "Kopeeritud. Kleebi .bib-faili."
+ },
+ "ol_noed": {
+  "message": "Klõpsa kõigepealt redaktori tekstis."
+ },
+ "ol_mal": {
+  "message": "Fail pole korrektne CSL-JSON."
+ },
+ "ol_n": {
+  "message": "viidet"
  }
 }

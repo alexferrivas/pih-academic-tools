@@ -10,5 +10,38 @@
  },
  "sinDoi": {
   "message": "PIH Academic: tältä sivulta ei löydy DOI-tunnusta. Kokeile artikkelin sivua lehden verkkosivustolla."
+ },
+ "ol_tit": {
+  "message": "Viittaa Overleafissa"
+ },
+ "ol_carga": {
+  "message": "Lataa kirjastosi: PIH:ssa Vie › CSL-JSON."
+ },
+ "ol_otra": {
+  "message": "Vaihda kirjasto"
+ },
+ "ol_busca": {
+  "message": "Hae tekijän, otsikon tai vuoden mukaan"
+ },
+ "ol_cita": {
+  "message": "Viittaa"
+ },
+ "ol_bib": {
+  "message": "Kopioi .bib-tiedostoon"
+ },
+ "ol_ok": {
+  "message": "Viittaus lisätty."
+ },
+ "ol_copiado": {
+  "message": "Kopioitu. Liitä .bib-tiedostoon."
+ },
+ "ol_noed": {
+  "message": "Napsauta ensin editorin tekstiä."
+ },
+ "ol_mal": {
+  "message": "Tiedosto ei ole kelvollinen CSL-JSON."
+ },
+ "ol_n": {
+  "message": "viitettä"
  }
 }

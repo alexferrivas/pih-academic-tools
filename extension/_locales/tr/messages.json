@@ -10,5 +10,38 @@
  },
  "sinDoi": {
   "message": "PIH Academic: bu sayfada hiç DOI bulamıyorum. Derginin sitesindeki makale sayfasını deneyin."
+ },
+ "ol_tit": {
+  "message": "Overleaf'te atıf yap"
+ },
+ "ol_carga": {
+  "message": "Kütüphanenizi yükleyin: PIH'te Dışa aktar › CSL-JSON."
+ },
+ "ol_otra": {
+  "message": "Kütüphaneyi değiştir"
+ },
+ "ol_busca": {
+  "message": "Yazar, başlık veya yıla göre ara"
+ },
+ "ol_cita": {
+  "message": "Atıf yap"
+ },
+ "ol_bib": {
+  "message": ".bib için kopyala"
+ },
+ "ol_ok": {
+  "message": "Atıf eklendi."
+ },
+ "ol_copiado": {
+  "message": "Kopyalandı. .bib dosyanıza yapıştırın."
+ },
+ "ol_noed": {
+  "message": "Önce düzenleyici metninin içine tıklayın."
+ },
+ "ol_mal": {
+  "message": "Dosya geçerli bir CSL-JSON değil."
+ },
+ "ol_n": {
+  "message": "kaynak"
  }
 }

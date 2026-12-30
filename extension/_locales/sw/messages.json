@@ -10,5 +10,38 @@
  },
  "sinDoi": {
   "message": "PIH Academic: sipati DOI yoyote kwenye ukurasa huu. Jaribu ukurasa wa makala kwenye tovuti ya jarida."
+ },
+ "ol_tit": {
+  "message": "Nukuu katika Overleaf"
+ },
+ "ol_carga": {
+  "message": "Pakia maktaba yako: kwenye PIH, Hamisha › CSL-JSON."
+ },
+ "ol_otra": {
+  "message": "Badilisha maktaba"
+ },
+ "ol_busca": {
+  "message": "Tafuta kwa mwandishi, kichwa au mwaka"
+ },
+ "ol_cita": {
+  "message": "Nukuu"
+ },
+ "ol_bib": {
+  "message": "Nakili kwa .bib"
+ },
+ "ol_ok": {
+  "message": "Nukuu imeingizwa."
+ },
+ "ol_copiado": {
+  "message": "Imenakiliwa. Bandika kwenye faili yako ya .bib."
+ },
+ "ol_noed": {
+  "message": "Bofya kwanza ndani ya maandishi ya kihariri."
+ },
+ "ol_mal": {
+  "message": "Faili si CSL-JSON halali."
+ },
+ "ol_n": {
+  "message": "marejeleo"
  }
 }

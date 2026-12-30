@@ -10,5 +10,38 @@
  },
  "sinDoi": {
   "message": "PIH Academic: jeg kan ikke finde nogen DOI på denne side. Prøv artiklens side på tidsskriftets websted."
+ },
+ "ol_tit": {
+  "message": "Citér i Overleaf"
+ },
+ "ol_carga": {
+  "message": "Indlæs dit bibliotek: i PIH, Eksportér › CSL-JSON."
+ },
+ "ol_otra": {
+  "message": "Skift bibliotek"
+ },
+ "ol_busca": {
+  "message": "Søg på forfatter, titel eller år"
+ },
+ "ol_cita": {
+  "message": "Citér"
+ },
+ "ol_bib": {
+  "message": "Kopiér til .bib"
+ },
+ "ol_ok": {
+  "message": "Citationen er indsat."
+ },
+ "ol_copiado": {
+  "message": "Kopieret. Indsæt i din .bib-fil."
+ },
+ "ol_noed": {
+  "message": "Klik først i editorens tekst."
+ },
+ "ol_mal": {
+  "message": "Filen er ikke gyldig CSL-JSON."
+ },
+ "ol_n": {
+  "message": "referencer"
  }
 }

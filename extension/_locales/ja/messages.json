@@ -10,5 +10,38 @@
  },
  "sinDoi": {
   "message": "PIH Academic：このページに DOI が見つかりません。学術誌のサイトにある論文のページで試してください。"
+ },
+ "ol_tit": {
+  "message": "Overleafで引用"
+ },
+ "ol_carga": {
+  "message": "ライブラリを読み込む：PIHの「エクスポート › CSL-JSON」。"
+ },
+ "ol_otra": {
+  "message": "ライブラリを変更"
+ },
+ "ol_busca": {
+  "message": "著者・タイトル・年で検索"
+ },
+ "ol_cita": {
+  "message": "引用"
+ },
+ "ol_bib": {
+  "message": ".bib用にコピー"
+ },
+ "ol_ok": {
+  "message": "引用を挿入しました。"
+ },
+ "ol_copiado": {
+  "message": "コピーしました。.bibファイルに貼り付けてください。"
+ },
+ "ol_noed": {
+  "message": "先にエディタの本文をクリックしてください。"
+ },
+ "ol_mal": {
+  "message": "有効なCSL-JSONファイルではありません。"
+ },
+ "ol_n": {
+  "message": "件の文献"
  }
 }

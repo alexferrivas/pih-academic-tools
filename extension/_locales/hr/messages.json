@@ -10,5 +10,38 @@
  },
  "sinDoi": {
   "message": "PIH Academic: na ovoj stranici ne nalazim nijedan DOI. Pokušaj na stranici članka na web-stranici časopisa."
+ },
+ "ol_tit": {
+  "message": "Citiraj u Overleafu"
+ },
+ "ol_carga": {
+  "message": "Učitajte knjižnicu: u PIH-u, Izvoz › CSL-JSON."
+ },
+ "ol_otra": {
+  "message": "Promijeni knjižnicu"
+ },
+ "ol_busca": {
+  "message": "Traži po autoru, naslovu ili godini"
+ },
+ "ol_cita": {
+  "message": "Citiraj"
+ },
+ "ol_bib": {
+  "message": "Kopiraj za .bib"
+ },
+ "ol_ok": {
+  "message": "Citat umetnut."
+ },
+ "ol_copiado": {
+  "message": "Kopirano. Zalijepite u datoteku .bib."
+ },
+ "ol_noed": {
+  "message": "Najprije kliknite u tekst uređivača."
+ },
+ "ol_mal": {
+  "message": "Datoteka nije valjan CSL-JSON."
+ },
+ "ol_n": {
+  "message": "referenci"
  }
 }

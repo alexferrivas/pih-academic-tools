@@ -10,5 +10,38 @@
  },
  "sinDoi": {
   "message": "PIH Academic: 이 페이지에서 DOI를 찾을 수 없습니다. 학술지 사이트의 논문 페이지에서 다시 시도하세요."
+ },
+ "ol_tit": {
+  "message": "Overleaf에서 인용"
+ },
+ "ol_carga": {
+  "message": "라이브러리 불러오기: PIH의 내보내기 › CSL-JSON."
+ },
+ "ol_otra": {
+  "message": "라이브러리 변경"
+ },
+ "ol_busca": {
+  "message": "저자, 제목, 연도로 검색"
+ },
+ "ol_cita": {
+  "message": "인용"
+ },
+ "ol_bib": {
+  "message": ".bib용 복사"
+ },
+ "ol_ok": {
+  "message": "인용을 삽입했습니다."
+ },
+ "ol_copiado": {
+  "message": "복사했습니다. .bib 파일에 붙여넣으세요."
+ },
+ "ol_noed": {
+  "message": "먼저 편집기 본문을 클릭하세요."
+ },
+ "ol_mal": {
+  "message": "올바른 CSL-JSON 파일이 아닙니다."
+ },
+ "ol_n": {
+  "message": "개 참고문헌"
  }
 }

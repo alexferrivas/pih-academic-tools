@@ -10,5 +10,38 @@
  },
  "sinDoi": {
   "message": "PIH Academic: इस पेज पर कोई DOI नहीं मिला। पत्रिका की वेबसाइट पर लेख के पेज पर आज़माएँ।"
+ },
+ "ol_tit": {
+  "message": "Overleaf में उद्धरण दें"
+ },
+ "ol_carga": {
+  "message": "अपनी लाइब्रेरी लोड करें: PIH में, निर्यात › CSL-JSON।"
+ },
+ "ol_otra": {
+  "message": "लाइब्रेरी बदलें"
+ },
+ "ol_busca": {
+  "message": "लेखक, शीर्षक या वर्ष से खोजें"
+ },
+ "ol_cita": {
+  "message": "उद्धृत करें"
+ },
+ "ol_bib": {
+  "message": ".bib के लिए कॉपी करें"
+ },
+ "ol_ok": {
+  "message": "उद्धरण डाल दिया गया।"
+ },
+ "ol_copiado": {
+  "message": "कॉपी हो गया। अपनी .bib फ़ाइल में चिपकाएँ।"
+ },
+ "ol_noed": {
+  "message": "पहले एडिटर के पाठ में क्लिक करें।"
+ },
+ "ol_mal": {
+  "message": "फ़ाइल मान्य CSL-JSON नहीं है।"
+ },
+ "ol_n": {
+  "message": "संदर्भ"
  }
 }

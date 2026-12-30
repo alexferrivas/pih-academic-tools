@@ -10,5 +10,38 @@
  },
  "sinDoi": {
   "message": "PIH Academic: šajā lapā neatradu nevienu DOI. Mēģiniet raksta lapā žurnāla vietnē."
+ },
+ "ol_tit": {
+  "message": "Citēt Overleaf"
+ },
+ "ol_carga": {
+  "message": "Ielādējiet bibliotēku: PIH, Eksportēt › CSL-JSON."
+ },
+ "ol_otra": {
+  "message": "Mainīt bibliotēku"
+ },
+ "ol_busca": {
+  "message": "Meklēt pēc autora, nosaukuma vai gada"
+ },
+ "ol_cita": {
+  "message": "Citēt"
+ },
+ "ol_bib": {
+  "message": "Kopēt .bib failam"
+ },
+ "ol_ok": {
+  "message": "Atsauce ievietota."
+ },
+ "ol_copiado": {
+  "message": "Nokopēts. Ielīmējiet .bib failā."
+ },
+ "ol_noed": {
+  "message": "Vispirms noklikšķiniet redaktora tekstā."
+ },
+ "ol_mal": {
+  "message": "Fails nav derīgs CSL-JSON."
+ },
+ "ol_n": {
+  "message": "atsauces"
  }
 }

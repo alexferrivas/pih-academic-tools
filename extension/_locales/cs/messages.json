@@ -10,5 +10,38 @@
  },
  "sinDoi": {
   "message": "PIH Academic: na této stránce nenacházím žádné DOI. Zkuste stránku článku na webu časopisu."
+ },
+ "ol_tit": {
+  "message": "Citovat v Overleaf"
+ },
+ "ol_carga": {
+  "message": "Načtěte knihovnu: v PIH, Export › CSL-JSON."
+ },
+ "ol_otra": {
+  "message": "Změnit knihovnu"
+ },
+ "ol_busca": {
+  "message": "Hledat podle autora, názvu nebo roku"
+ },
+ "ol_cita": {
+  "message": "Citovat"
+ },
+ "ol_bib": {
+  "message": "Kopírovat pro .bib"
+ },
+ "ol_ok": {
+  "message": "Citace vložena."
+ },
+ "ol_copiado": {
+  "message": "Zkopírováno. Vložte do souboru .bib."
+ },
+ "ol_noed": {
+  "message": "Nejprve klikněte do textu editoru."
+ },
+ "ol_mal": {
+  "message": "Soubor není platný CSL-JSON."
+ },
+ "ol_n": {
+  "message": "referencí"
  }
 }

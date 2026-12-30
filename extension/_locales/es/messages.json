@@ -60,5 +60,38 @@
     "content": "$1"
    }
   }
+ },
+ "ol_tit": {
+  "message": "Citar en Overleaf"
+ },
+ "ol_carga": {
+  "message": "Carga tu biblioteca: en PIH, Exportar › CSL-JSON."
+ },
+ "ol_otra": {
+  "message": "Cambiar biblioteca"
+ },
+ "ol_busca": {
+  "message": "Buscar por autor, título o año"
+ },
+ "ol_cita": {
+  "message": "Citar"
+ },
+ "ol_bib": {
+  "message": "Copiar para tu .bib"
+ },
+ "ol_ok": {
+  "message": "Cita insertada."
+ },
+ "ol_copiado": {
+  "message": "Copiado. Pégalo en tu archivo .bib."
+ },
+ "ol_noed": {
+  "message": "Haz clic primero en el texto del editor."
+ },
+ "ol_mal": {
+  "message": "El archivo no es un CSL-JSON válido."
+ },
+ "ol_n": {
+  "message": "referencias"
  }
 }

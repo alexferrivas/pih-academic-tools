@@ -1,0 +1,47 @@
+{
+ "nombre": {
+  "message": "PIH Academic"
+ },
+ "descripcion": {
+  "message": "Von jeder Website in PIH speichern"
+ },
+ "boton": {
+  "message": "In PIH speichern"
+ },
+ "sinDoi": {
+  "message": "PIH Academic: Auf dieser Seite wurde keine DOI gefunden. Versuchen Sie es auf der Seite des Artikels bei der Zeitschrift."
+ },
+ "ol_tit": {
+  "message": "In Overleaf zitieren"
+ },
+ "ol_carga": {
+  "message": "Bibliothek laden: in PIH unter Export › CSL-JSON."
+ },
+ "ol_otra": {
+  "message": "Bibliothek wechseln"
+ },
+ "ol_busca": {
+  "message": "Nach Autor, Titel oder Jahr suchen"
+ },
+ "ol_cita": {
+  "message": "Zitieren"
+ },
+ "ol_bib": {
+  "message": "Für .bib kopieren"
+ },
+ "ol_ok": {
+  "message": "Zitat eingefügt."
+ },
+ "ol_copiado": {
+  "message": "Kopiert. In die .bib-Datei einfügen."
+ },
+ "ol_noed": {
+  "message": "Klicke zuerst in den Editortext."
+ },
+ "ol_mal": {
+  "message": "Die Datei ist kein gültiges CSL-JSON."
+ },
+ "ol_n": {
+  "message": "Einträge"
+ }
+}

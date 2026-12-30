@@ -10,5 +10,38 @@
  },
  "sinDoi": {
   "message": "PIH Academic: šiame puslapyje neradau jokio DOI. Pabandykite straipsnio puslapyje žurnalo svetainėje."
+ },
+ "ol_tit": {
+  "message": "Cituoti Overleaf"
+ },
+ "ol_carga": {
+  "message": "Įkelkite biblioteką: PIH, Eksportuoti › CSL-JSON."
+ },
+ "ol_otra": {
+  "message": "Keisti biblioteką"
+ },
+ "ol_busca": {
+  "message": "Ieškoti pagal autorių, pavadinimą ar metus"
+ },
+ "ol_cita": {
+  "message": "Cituoti"
+ },
+ "ol_bib": {
+  "message": "Kopijuoti į .bib"
+ },
+ "ol_ok": {
+  "message": "Citata įterpta."
+ },
+ "ol_copiado": {
+  "message": "Nukopijuota. Įklijuokite į .bib failą."
+ },
+ "ol_noed": {
+  "message": "Pirmiausia spustelėkite redaktoriaus tekstą."
+ },
+ "ol_mal": {
+  "message": "Failas nėra tinkamas CSL-JSON."
+ },
+ "ol_n": {
+  "message": "šaltinių"
  }
 }

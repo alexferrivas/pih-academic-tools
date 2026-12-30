@@ -1,8 +1,5 @@
 // Citar en Overleaf: biblioteca de PIH (CSL-JSON) guardada en la extensión; inserta \cite{clave} en el editor.
-const OL_ES = (chrome.i18n.getUILanguage ? chrome.i18n.getUILanguage() : "es").startsWith("es");
-const OL = OL_ES
-  ? {tit:"Citar en Overleaf", carga:"Carga tu biblioteca: en PIH, Exportar › CSL-JSON.", otra:"Cambiar biblioteca", busca:"Buscar por autor, título o año", cita:"Citar", bib:"Copiar para tu .bib", ok:"Cita insertada.", copiado:"Copiado. Pégalo en tu archivo .bib.", noed:"Haz clic primero en el texto del editor.", mal:"El archivo no es un CSL-JSON válido.", n:"referencias"}
-  : {tit:"Cite in Overleaf", carga:"Load your library: in PIH, Export › CSL-JSON.", otra:"Change library", busca:"Search by author, title or year", cita:"Cite", bib:"Copy for your .bib", ok:"Citation inserted.", copiado:"Copied. Paste it into your .bib file.", noed:"Click inside the editor text first.", mal:"The file is not valid CSL-JSON.", n:"references"};
+const OL = Object.fromEntries("tit carga otra busca cita bib ok copiado noed mal n".split(" ").map(k => [k, chrome.i18n.getMessage("ol_" + k) || k]));
 
 const olNorm = s => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^\p{L}\p{N}\s]/gu, " ");
 const olAno = o => o.issued && o.issued["date-parts"] && o.issued["date-parts"][0] ? String(o.issued["date-parts"][0][0] || "") : "";

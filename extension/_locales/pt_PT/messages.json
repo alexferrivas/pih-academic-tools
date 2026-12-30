@@ -10,5 +10,38 @@
  },
  "sinDoi": {
   "message": "PIH Academic: não encontro nenhum DOI nesta página. Experimente na página do artigo no site da revista."
+ },
+ "ol_tit": {
+  "message": "Citar no Overleaf"
+ },
+ "ol_carga": {
+  "message": "Carregue a sua biblioteca: no PIH, Exportar › CSL-JSON."
+ },
+ "ol_otra": {
+  "message": "Mudar de biblioteca"
+ },
+ "ol_busca": {
+  "message": "Procurar por autor, título ou ano"
+ },
+ "ol_cita": {
+  "message": "Citar"
+ },
+ "ol_bib": {
+  "message": "Copiar para o .bib"
+ },
+ "ol_ok": {
+  "message": "Citação inserida."
+ },
+ "ol_copiado": {
+  "message": "Copiado. Cole no seu ficheiro .bib."
+ },
+ "ol_noed": {
+  "message": "Clique primeiro no texto do editor."
+ },
+ "ol_mal": {
+  "message": "O ficheiro não é um CSL-JSON válido."
+ },
+ "ol_n": {
+  "message": "referências"
  }
 }

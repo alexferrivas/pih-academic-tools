@@ -10,5 +10,38 @@
  },
  "sinDoi": {
   "message": "PIH Academic: no trobo cap DOI en aquesta pàgina. Prova-ho a la pàgina de l'article a la revista."
+ },
+ "ol_tit": {
+  "message": "Cita a Overleaf"
+ },
+ "ol_carga": {
+  "message": "Carrega la teva biblioteca: a PIH, Exporta › CSL-JSON."
+ },
+ "ol_otra": {
+  "message": "Canvia de biblioteca"
+ },
+ "ol_busca": {
+  "message": "Cerca per autor, títol o any"
+ },
+ "ol_cita": {
+  "message": "Cita"
+ },
+ "ol_bib": {
+  "message": "Copia per al .bib"
+ },
+ "ol_ok": {
+  "message": "Cita inserida."
+ },
+ "ol_copiado": {
+  "message": "Copiat. Enganxa-ho al fitxer .bib."
+ },
+ "ol_noed": {
+  "message": "Fes clic primer al text de l'editor."
+ },
+ "ol_mal": {
+  "message": "El fitxer no és un CSL-JSON vàlid."
+ },
+ "ol_n": {
+  "message": "referències"
  }
 }
